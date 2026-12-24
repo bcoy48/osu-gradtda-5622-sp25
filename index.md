@@ -6,7 +6,7 @@ layout: default
 <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
 <script src="https://cdn.datatables.net/1.10.21/js/jquery.dataTables.min.js"></script>
 
-# SPRING 2026
+# SPRING 2027
 
 ## Class Information
 
@@ -119,6 +119,6 @@ There might be tentative bonus points assigned for harder math or cs problems. M
 
 </table>
 
-#### Site created by Greg Ryslik (gryslik) for Spring 2024 term. Adapted by Brad Coy (bcoy48) for Spring 2025, 2026 terms.
+#### Site created by Greg Ryslik (gryslik) for Spring 2024 term. Adapted by Brad  (bcoy48) for Spring 2025 - 2027 terms.
 
 {{ page.last_modified_at }}
